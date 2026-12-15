@@ -1,4 +1,4 @@
-# Regional order fragmentation (CSCI 7785, Option 2)
+# Regional order fragmentation (CSCI 7785)
 
 Requires Python 3 with the standard sqlite3 module. From this directory run:
 
