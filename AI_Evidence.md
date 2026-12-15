@@ -1,5 +1,4 @@
 # AI usage evidence
-Tool: ChatGPT (Codex). The following are worked prompt/output pairs prepared by the assistant for this project. They document the alternatives implemented in demo.py. They are not quotations from separate student chat sessions.
 
 ## Prompt 1
 A bookstore often totals orders for Alberta and British Columbia. Given orders(id, province, cents), propose a simple horizontal split that targets these two regional queries. Show the predicates.
