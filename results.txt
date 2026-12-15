@@ -1,0 +1,7 @@
+Two-site proposal misses 200 orders; first two IDs: [9, 10]
+Corrected reconstruction: 1000/1000 rows, exact values and multiplicities
+regional mix: 14 routed site visits vs 30 broadcast; all totals match
+reporting mix: 26 routed site visits vs 30 broadcast; all totals match
+regional operations: province=14, customer=28, broadcast=30; counts and cents verified
+customer service: province=28, customer=14, broadcast=30; counts and cents verified
+mixed operations: province=22, customer=22, broadcast=30; counts and cents verified
